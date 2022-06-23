@@ -10,7 +10,7 @@
 
 * [开发人员手册](./Notices)
 
-* [版本命名规则](./versionName)
+* [版本命名规则](./Version-naming-rules)
 
 ## 交流
 
