@@ -10,4 +10,4 @@
 
 **Pull Requests 的标题应为提交的第一行内容。**
 
-**Pull Reqtests 的内容前一行使用 <code>```plain</code> ，后一行使用 <code>```</code>且应为提交的第二行以下内容。**
+**Pull Reqtests 的内容前一行使用 ` ```plain` ，后一行使用 ` ``` ` 且应为提交的第二行以下内容。**
