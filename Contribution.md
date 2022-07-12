@@ -1,10 +1,6 @@
 欢迎！
 
-**Before you contribute, please read the [Contributing Notices](./Notices)
-
 **更改前请仔细阅读 [ScratchOff 开发人员手册](./Notices)。**
-
-If you have any questions, please contact us.
 
 若有任何疑问欢迎 [联系我们](./Contact)。
 
